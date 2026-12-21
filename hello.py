@@ -1,1 +1,1 @@
-print("This is the second day of my AI journey")
+print("This is the second day of my AI journey")    
