@@ -22,6 +22,6 @@
   - *Delegation:* deciding which work to do myself and which to give AI
   - *Description:* explaining clearly what I want (good prompts)
   - *Discernment:* checking if AI's answers are accurate and useful
-  - *Diligence:* taking responsibility for how I use AI's work: honest, ethical, safe.ggg
+  - *Diligence:* taking responsibility for how I use AI's work: honest, ethical, safe.
 
 **Key lesson:** AI is a powerful partner, but I'm still responsible for the final result.
