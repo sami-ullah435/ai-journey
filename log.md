@@ -25,3 +25,18 @@
   - *Diligence:* taking responsibility for how I use AI's work: honest, ethical, safe.
 
 **Key lesson:** AI is a powerful partner, but I'm still responsible for the final result.
+
+## Day 5: 22 Dec 2026
+**Course:** AI Fluency (Anthropic Academy)
+
+**What I learned**
+- **What makes generative AI work:**
+  - *Neural networks and transformers:* the architecture behind modern AI models
+  - *Data:* trained on huge amounts of text from articles, websites, books and code
+  - *Computing power:* training needs massive amounts of compute
+- **How models work:** they learn patterns from data and generate responses one piece at a time.
+- **Limitations:** AI can make mistakes, sound confident when it's wrong, and lack recent information.
+- **Extending AI:** tools like web search, file uploads and connected apps give it more abilities.
+- **Delegation in depth:** knowing what AI can and can't do, and deciding which parts of a task I do myself and which I give to AI.
+
+**Key lesson:** AI is powerful but not perfect. I decide what to delegate, and I check the results.
