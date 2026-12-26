@@ -40,3 +40,14 @@
 - **Delegation in depth:** knowing what AI can and can't do, and deciding which parts of a task I do myself and which I give to AI.
 
 **Key lesson:** AI is powerful but not perfect. I decide what to delegate, and I check the results.
+
+## Day 6: 26 Dec 2026
+**Course:** AI Fluency (Anthropic Academy), completed, badge earned
+
+**What I learned**
+- **AI vs machine learning:**
+  - *AI* is the whole field of making computers do tasks that normally need human intelligence.
+  - *Machine learning* is a part of AI where computers learn patterns from data instead of following hand-written rules, and improve as they get more data.
+- **Example:** a recommendation system that learns from what users watch or click is machine learning, inside the bigger field of AI.
+
+**Key lesson:** all machine learning is AI, but not all AI is machine learning.
