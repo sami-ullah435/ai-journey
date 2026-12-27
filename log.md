@@ -51,3 +51,20 @@
 - **Example:** a recommendation system that learns from what users watch or click is machine learning, inside the bigger field of AI.
 
 **Key lesson:** all machine learning is AI, but not all AI is machine learning.
+
+## Day 7: 27 Dec 2026
+**Course:** Elements of AI, Chapter 1: What is AI? (parts 1–3)
+
+**What I learned**
+- **Defining AI is hard.** "Intelligence" is a *suitcase word*: it packs many meanings into one word. Two useful properties of AI are **autonomy** (working without constant guidance) and **adaptivity** (improving from experience).
+- **Related fields:**
+  - *Machine learning* is part of AI.
+  - *Deep learning* is part of machine learning.
+  - *Data science* overlaps with AI and ML but is a separate field.
+- **Philosophy of AI:**
+  - *Turing test:* if a machine's conversation can't be told apart from a human's, should we call it intelligent?
+  - *Chinese room:* a system can give correct answers by following rules without understanding anything.
+  - The big question: is AI really intelligent, or does it only *behave* intelligently?
+- **Narrow vs general AI:** today's AI is narrow (good at specific tasks); general AI doesn't exist yet.
+
+**Key lesson:** acting intelligent and understanding aren't the same thing.
